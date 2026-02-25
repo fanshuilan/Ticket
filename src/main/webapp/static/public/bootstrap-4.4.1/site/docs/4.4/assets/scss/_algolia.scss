@@ -1,0 +1,155 @@
+// stylelint-disable declaration-no-important
+
+// Docsearch overrides
+//
+// `` indicates overridden properties.
+.algolia-autocomplete {
+  display: block ;
+  flex: 1;
+
+  // Menu container
+  .ds-dropdown-menu {
+    width: 100%;
+    min-width: 0 ;
+    max-width: none ;
+    padding: .75rem 0 ;
+    background-color: $white;
+    background-clip: padding-box;
+    border: 1px solid rgba(0, 0, 0, .1);
+    box-shadow: 0 .5rem 1rem rgba(0, 0, 0, .175);
+
+    @include media-breakpoint-up(md) {
+      width: 175%;
+    }
+
+    // Caret
+    &::before {
+      display: none ;
+    }
+
+    [class^="ds-dataset-"] {
+      padding: 0 ;
+      overflow: visible ;
+      background-color: transparent ;
+      border: 0 ;
+    }
+
+    .ds-suggestions {
+      margin-top: 0 ;
+    }
+  }
+
+  .algolia-docsearch-suggestion {
+    padding: 0 ;
+    overflow: visible ;
+  }
+
+  .algolia-docsearch-suggestion--category-header {
+    padding: .125rem 1rem ;
+    margin-top: 0 ;
+    @include font-size(.875rem, true);
+    font-weight: 600 ;
+    color: $bd-purple-bright ;
+    border-bottom: 0 ;
+  }
+
+  .algolia-docsearch-suggestion--wrapper {
+    float: none ;
+    padding-top: 0 ;
+  }
+
+  // Section header
+  .algolia-docsearch-suggestion--subcategory-column {
+    float: none ;
+    width: auto ;
+    padding: 0 ;
+    text-align: left ;
+  }
+
+  .algolia-docsearch-suggestion--subcategory-inline {
+    display: block ;
+    @include font-size(.875rem);
+    color: $gray-700;
+
+    &::after {
+      padding: 0 .25rem;
+      content: "/";
+    }
+  }
+
+  .algolia-docsearch-suggestion--content {
+    display: flex;
+    flex-wrap: wrap;
+    float: none ;
+    width: 100% ;
+    padding: .25rem 1rem ;
+
+    // Vertical divider between column header and content
+    &::before {
+      display: none ;
+    }
+  }
+
+  .ds-suggestion {
+    &:not(:first-child) {
+      .algolia-docsearch-suggestion--category-header {
+        padding-top: .75rem ;
+        margin-top: .75rem ;
+        border-top: 1px solid rgba(0, 0, 0, .1);
+      }
+    }
+
+    .algolia-docsearch-suggestion--subcategory-column {
+      display: none ;
+    }
+  }
+
+  .algolia-docsearch-suggestion--title {
+    display: block;
+    margin-bottom: 0 ;
+    @include font-size(.875rem, true);
+    font-weight: 400 ;
+  }
+
+  .algolia-docsearch-suggestion--text {
+    flex: 0 0 100%;
+    max-width: 100%;
+    padding: .2rem 0;
+    @include font-size(.8125rem, true);
+    font-weight: 400;
+    line-height: 1.25 ;
+    color: $gray-600;
+  }
+
+  .algolia-docsearch-footer {
+    float: none ;
+    width: auto ;
+    height: auto ;
+    padding: .75rem 1rem 0;
+    @include font-size(.75rem, true);
+    line-height: 1 ;
+    color: #767676 ;
+    border-top: 1px solid rgba(0, 0, 0, .1);
+  }
+
+  .algolia-docsearch-footer--logo {
+    display: inline ;
+    overflow: visible ;
+    color: inherit ;
+    text-indent: 0 ;
+    background: none ;
+  }
+
+  .algolia-docsearch-suggestion--highlight {
+    color: #5f2dab;
+    background-color: rgba(154, 132, 187, .12);
+  }
+
+  .algolia-docsearch-suggestion--text .algolia-docsearch-suggestion--highlight {
+    box-shadow: inset 0 -2px 0 0 rgba(95, 45, 171, .5) ;
+  }
+
+  .ds-suggestion.ds-cursor .algolia-docsearch-suggestion--content {
+    background-color: rgba(208, 189, 236, .15) ;
+  }
+}

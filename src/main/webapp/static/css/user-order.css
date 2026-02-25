@@ -1,0 +1,388 @@
+/* ========================================
+   user-order.css - 我的订单页面
+   ======================================== */
+
+/* 全局背景 */
+html {
+    background-color: #f8f8f8;
+}
+
+/* 导航栏样式 */
+.input {
+    background-color: white;
+    box-shadow: 0 5px 5px #e9e9e9;
+}
+
+/* 页面主体容器 */
+.content-box {
+    width: 1180px;
+    margin: 0 auto;
+    margin-top: 118px;
+    display: flex;
+    gap: 30px;
+}
+
+/* ===== 左侧侧边栏 ===== */
+aside {
+    width: 260px;
+    background-color: #FFFFFF;
+    border-radius: 12px;
+    box-shadow: 0 2px 12px rgba(0, 0, 0, 0.04);
+    border: 1px solid #EEEEEE;
+    overflow: hidden;
+    align-self: flex-start;
+}
+
+/* 用户卡片 */
+aside .user {
+    padding: 30px 20px;
+    text-align: center;
+    border-bottom: 1px solid #EEEEEE;
+}
+
+aside .user img {
+    width: 100px;
+    height: 100px;
+    border-radius: 50%;
+    object-fit: cover;
+    border: 3px solid #E8F0F7;
+    margin-bottom: 15px;
+}
+
+aside .user .user-name {
+    font-size: 20px;
+    font-weight: 600;
+    color: #424242;
+    margin: 10px 0 15px;
+}
+
+/* 个人资料按钮 */
+aside .user .user-a a {
+    display: inline-block;
+    padding: 8px 30px;
+    background-color: #6C8EB2;
+    color: #FFFFFF;
+    border-radius: 40px;
+    font-size: 15px;
+    font-weight: 500;
+    text-decoration: none;
+    transition: all 0.25s ease;
+    box-shadow: 0 4px 12px rgba(108, 142, 178, 0.2);
+}
+
+aside .user .user-a a:hover {
+    background-color: #4A6B8A;
+    transform: translateY(-2px);
+    box-shadow: 0 8px 18px rgba(108, 142, 178, 0.3);
+}
+
+/* 分隔空白 */
+aside .jiange {
+    display: none;
+}
+
+/* 侧边栏菜单 */
+aside ul {
+    padding: 15px 0;
+    margin: 0;
+    list-style: none;
+}
+
+aside ul li {
+    margin: 0;
+    padding: 0;
+    border-bottom: 1px solid #EEEEEE;
+}
+
+aside ul li:last-child {
+    border-bottom: none;
+}
+
+aside ul li a {
+    display: block;
+    padding: 14px 25px;
+    color: #616161;
+    font-size: 16px;
+    text-decoration: none;
+    transition: all 0.2s ease;
+    position: relative;
+}
+
+/* 当前选中菜单项（我的订单） */
+aside ul li.liinfo a {
+    background-color: #E8F0F7;
+    color: #3A5470;
+    font-weight: 500;
+    border-left: 4px solid #6C8EB2;
+}
+
+aside ul li a:hover {
+    background-color: #E8F0F7;
+    color: #3A5470;
+    padding-left: 30px;
+}
+
+/* ===== 右侧内容区 ===== */
+.userinfo {
+    flex: 1;
+    background-color: #FFFFFF;
+    border-radius: 12px;
+    box-shadow: 0 2px 12px rgba(0, 0, 0, 0.04);
+    border: 1px solid #EEEEEE;
+    overflow: hidden;
+    padding: 30px;
+}
+
+/* 页面标题 */
+.userinfo .myart {
+    margin-bottom: 25px;
+    border-bottom: 1px solid #EEEEEE;
+    padding-bottom: 15px;
+}
+
+.userinfo .myart p {
+    font-size: 22px;
+    font-weight: 600;
+    color: #424242;
+    margin: 0;
+    padding-left: 15px;
+    position: relative;
+    display: inline-block;
+}
+
+.userinfo .myart p::before {
+    content: '';
+    position: absolute;
+    left: 0;
+    top: 50%;
+    transform: translateY(-50%);
+    width: 5px;
+    height: 24px;
+    background-color: #7FA2C3;
+    border-radius: 3px;
+}
+
+/* 订单列表容器 */
+.block2 {
+    width: 100%;
+}
+
+/* 单个订单卡片 */
+.block2 .list {
+    width: 100%;
+    margin-bottom: 20px;
+    background-color: #FFFFFF;
+    border: 1px solid #EEEEEE;
+    border-radius: 12px;
+    overflow: hidden;
+    box-shadow: 0 2px 8px rgba(0, 0, 0, 0.02);
+    transition: all 0.25s ease;
+}
+
+.block2 .list:hover {
+    box-shadow: 0 8px 20px rgba(108, 142, 178, 0.1);
+    border-color: #9BB7D4;
+}
+
+/* 订单头部（日期） */
+.block2 .list .list-header {
+    background-color: #F5F5F5;
+    padding: 12px 20px;
+    border-bottom: 1px solid #EEEEEE;
+}
+
+.block2 .list .list-header p {
+    margin: 0;
+    font-size: 14px;
+    color: #616161;
+    font-weight: 500;
+}
+
+/* 订单内容区域 */
+.block2 .list .list-content {
+    padding: 20px;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    flex-wrap: wrap;
+    gap: 15px;
+}
+
+/* 左侧信息区（电影信息） */
+.block2 .list .list-content .list-left {
+    display: flex;
+    gap: 20px;
+    align-items: center;
+    flex: 1;
+}
+
+/* 电影海报 */
+.block2 .list .list-content .list-left .left-img {
+    width: 80px;
+    height: 110px;
+    flex-shrink: 0;
+    overflow: hidden;
+    border-radius: 8px;
+    box-shadow: 0 4px 10px rgba(0, 0, 0, 0.1);
+}
+
+.block2 .list .list-content .list-left .left-img img {
+    width: 100%;
+    height: 100%;
+    object-fit: cover;
+}
+
+/* 电影详情文本 */
+.block2 .list .list-content .list-left .left-content {
+    display: flex;
+    flex-direction: column;
+    gap: 5px;
+}
+
+.block2 .list .list-content .list-left .left-content h4 {
+    margin: 0;
+    font-size: 18px;
+    font-weight: 600;
+    color: #424242;
+}
+
+.block2 .list .list-content .list-left .left-content p {
+    margin: 0;
+    font-size: 14px;
+    color: #616161;
+    line-height: 1.5;
+}
+
+/* 右侧操作区（状态和按钮） */
+.block2 .list .list-content .list-right {
+    display: flex;
+    flex-direction: column;
+    align-items: flex-end;
+    gap: 10px;
+    min-width: 100px;
+}
+
+/* 订单状态标签 */
+.block2 .list .list-content .list-right .paid {
+    display: inline-block;
+    padding: 5px 15px;
+    background-color: #E8F0F7;
+    color: #3A5470;
+    border-radius: 30px;
+    font-size: 14px;
+    font-weight: 500;
+    border: 1px solid #9BB7D4;
+}
+
+/* 按钮样式（取消订单/支付） */
+.block2 .list .list-content .list-right .cancel-order {
+    display: inline-block;
+    padding: 8px 20px;
+    background-color: #6C8EB2;
+    color: #FFFFFF;
+    border: none;
+    border-radius: 30px;
+    font-size: 14px;
+    font-weight: 500;
+    cursor: pointer;
+    transition: all 0.25s ease;
+    text-decoration: none;
+    box-shadow: 0 4px 8px rgba(108, 142, 178, 0.2);
+}
+
+.block2 .list .list-content .list-right .cancel-order:hover {
+    background-color: #4A6B8A;    /* 深蓝 */
+    transform: translateY(-2px);
+    box-shadow: 0 8px 16px rgba(108, 142, 178, 0.3);
+}
+
+
+.block2 .list .list-content .list-right .cancel-order[type="submit"] {
+
+}
+
+/* 分页区域 */
+.userinfo .page {
+    margin-top: 40px;
+    text-align: center;
+}
+
+.userinfo .pagination {
+    display: inline-flex;
+    flex-wrap: wrap;
+    gap: 8px;
+    padding: 0;
+    margin: 0;
+    list-style: none;
+}
+
+.userinfo .page-item {
+    margin: 0;
+}
+
+.userinfo .page-link {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    min-width: 40px;
+    height: 40px;
+    padding: 0 8px;
+    background-color: #FFFFFF;
+    border: 1px solid #E0E0E0;
+    border-radius: 8px;
+    color: #616161;
+    font-size: 14px;
+    transition: all 0.2s ease;
+    text-decoration: none;
+    box-shadow: 0 2px 4px rgba(0, 0, 0, 0.02);
+}
+
+.userinfo .page-link:hover {
+    background-color: #E8F0F7;
+    border-color: #9BB7D4;
+    color: #3A5470;
+    transform: translateY(-1px);
+    box-shadow: 0 4px 8px rgba(108, 142, 178, 0.1);
+}
+
+.userinfo .page-item.active .page-link {
+    background-color: #6C8EB2;
+    border-color: #6C8EB2;
+    color: #FFFFFF;
+    font-weight: 500;
+}
+
+/* 响应式设计 */
+@media (max-width: 1200px) {
+    .content-box {
+        width: 95%;
+    }
+}
+
+@media (max-width: 992px) {
+    .content-box {
+        flex-direction: column;
+    }
+    aside {
+        width: 100%;
+    }
+    .userinfo {
+        width: 100%;
+    }
+}
+
+@media (max-width: 768px) {
+    .block2 .list .list-content {
+        flex-direction: column;
+        align-items: flex-start;
+    }
+    .block2 .list .list-content .list-right {
+        align-items: flex-start;
+        width: 100%;
+    }
+    .userinfo .page-link {
+        min-width: 36px;
+        height: 36px;
+        font-size: 13px;
+    }
+}

@@ -1,0 +1,261 @@
+/* ========================================
+   style.css - 选座页面专用样式
+   基于 W3layouts 模板，适配莫兰迪色系
+   ======================================== */
+
+/* 基础重置（保留原有功能，仅修改颜色） */
+body {
+  background-color: #f8f8f8;
+  font-family: 'Open Sans', sans-serif;
+}
+
+.input {
+  background-color: white;
+  box-shadow: 0 5px 5px #e9e9e9;
+}
+
+/* 主内容区 */
+.content {
+  padding: 50px 0;
+  background-color: #f8f8f8;
+}
+
+body.main {
+  width: 55%;
+  margin: 100px auto 0;
+  background: #f10000;
+  padding: 30px;
+  border-radius: 12px;
+  box-shadow: 0 2px 12px rgba(0, 0, 0, 0.04);
+  border: 1px solid #EEEEEE;
+}
+
+.main h2 {
+  color: #424242;
+  font-size: 28px;
+  text-align: center;
+  margin-bottom: 30px;
+  font-weight: 500;
+}
+
+/* 屏幕 */
+.front {
+  width: 80%;
+  margin: 5px auto 45px;
+  background-color: #9BB7D4;      /* 淡蓝色屏幕 */
+  color: #FFFFFF;
+  text-align: center;
+  padding: 9px 0;
+  border-radius: 3px;
+}
+
+/* 座位图容器 */
+div.seatCharts-container {
+  border-right: 1px solid #E0E0E0;
+  width: 58%;
+  padding: 0 20px 0 0;
+  float: left;
+}
+
+div.seatCharts-cell {
+  color: #424242;                 /* 深灰文字 */
+  height: 29px;
+  width: 29px;
+  line-height: 27px;
+  margin: 3px;
+  float: left;
+  text-align: center;
+  outline: none;
+  font-size: 13px;
+}
+
+div.seatCharts-seat {
+  color: #FFFFFF;
+  cursor: pointer;
+  border-radius: 3px;
+}
+
+div.seatCharts-seat.available {
+  background-color: #BDBDBD;      /* 中灰表示可选 */
+}
+
+div.seatCharts-seat.focused {
+  background-color: #9BB7D4;      /* 淡蓝聚焦 */
+  border: none;
+}
+
+div.seatCharts-seat.selected {
+  background-color: #6C8EB2;      /* 莫兰迪蓝表示已选 */
+}
+
+div.seatCharts-seat.unavailable {
+  background-color: #D88A8A;      /* 莫兰迪红表示已售 */
+  cursor: not-allowed;
+}
+
+div.seatCharts-row {
+  height: 35px;
+}
+
+div.seatCharts-row:after {
+  clear: both;
+}
+
+/* 右侧详情面板 */
+.booking-details {
+  float: right;
+  width: 38%;
+}
+
+.booking-details h3 {
+  margin: 5px 5px 0 0;
+  font-size: 16px;
+}
+
+.booking-details p {
+  line-height: 1.5em;
+  font-size: 18px;
+  color: #6C8EB2;                 /* 莫兰迪蓝 */
+  font-weight: 600;
+}
+
+.booking-details p span {
+  color: #616161;
+  font-size: 14px;
+  font-weight: normal;
+}
+
+ul.book-left {
+  float: left;
+  width: 35%;
+}
+ul.book-right {
+  float: right;
+  width: 63%;
+}
+ul.book-left li {
+  font-size: 16px;
+  font-weight: 600;
+  color: #6C8EB2;                 /* 蓝 */
+  line-height: 1.9em;
+}
+ul.book-right li {
+  font-size: 16px;
+  font-weight: 500;
+  color: #424242;                  /* 深灰 */
+  line-height: 1.9em;
+}
+
+/* 已选座位列表 */
+#selected-seats {
+  max-height: 84px;
+  overflow-y: auto;
+  overflow-x: none;
+  width: 200px;
+}
+#selected-seats li {
+  border: 1px solid #E0E0E0;
+  background: #FAFAFA;
+  margin: 6px 0;
+  font-size: 14px;
+  font-weight: bold;
+  text-align: center;
+  color: #424242;
+  padding: 6px 11px;
+  width: 50%;
+  border-radius: 4px;
+}
+
+/* 购买按钮 */
+.checkout-button {
+  display: block;
+  margin: 16px 0 22px;
+  border: none;
+  font-size: 16px;
+  cursor: pointer;
+  background: #6C8EB2;            /* 莫兰迪蓝 */
+  padding: 10px 20px;
+  color: #FFFFFF;
+  border-radius: 40px;
+  outline: none;
+  transition: all 0.3s ease;
+  box-shadow: 0 4px 12px rgba(108, 142, 178, 0.2);
+}
+.checkout-button:hover {
+  background: #4A6B8A;             /* 深蓝 */
+  transform: translateY(-2px);
+  box-shadow: 0 8px 18px rgba(108, 142, 178, 0.3);
+}
+
+/* 图例 */
+.seatCharts-legendItem {
+  margin-top: 10px;
+  line-height: 2;
+}
+span.seatCharts-legendDescription {
+  margin-left: 5px;
+  line-height: 30px;
+  color: #616161;
+}
+
+/* 响应式（保留原模板的媒体查询，仅改颜色） */
+@media (max-width: 1024px) {
+  div.seatCharts-container {
+    width: 57%;
+    padding: 0 13px 0 0;
+  }
+  .booking-details {
+    width: 36%;
+  }
+}
+@media (max-width: 991px) {
+  div.seatCharts-container {
+    width: 58%;
+  }
+}
+@media (max-width: 800px) {
+  .main {
+    width: 79%;
+  }
+  .booking-details {
+    width: 33%;
+  }
+  div.seatCharts-container {
+    width: 62%;
+  }
+  .front {
+    margin: 5px 9px 45px 38px;
+  }
+  ul.book-right {
+    width: 57%;
+  }
+}
+@media (max-width: 768px) {
+  div.seatCharts-container {
+    width: 60%;
+  }
+  .main {
+    width: 85%;
+  }
+}
+@media (max-width: 667px) {
+  div.seatCharts-container {
+    width: 100%;
+    padding: 0;
+    border: none;
+  }
+  .booking-details {
+    width: 100%;
+    margin-top: 35px;
+  }
+  .main {
+    width: 59%;
+  }
+}
+@media (max-width: 480px) {
+  .main {
+    padding: 18px;
+    width: 81%;
+  }
+}
+/* 其他媒体查询略... */

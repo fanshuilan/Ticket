@@ -1,0 +1,432 @@
+/* ========================================
+   message.css - 电影详情页
+   ======================================== */
+
+.bar {
+    width: 100%;
+    background: linear-gradient(135deg, #2C3E50 0%, #1A2634 100%);
+    color: #FFFFFF;
+    padding: 40px 0;
+    margin-top: 68px;
+    margin-bottom: 30px;
+}
+
+.bar-container {
+    width: 90%;
+    max-width: 1200px;
+    margin: 0 auto;
+    display: flex;
+    align-items: flex-start;
+    gap: 40px;
+}
+
+/* 电影海报 */
+.bar-img-a {
+    flex-shrink: 0;
+    width: 260px;
+    border-radius: 12px;
+    overflow: hidden;
+    box-shadow: 0 20px 30px rgba(0, 0, 0, 0.3);
+}
+
+.bar-img {
+    width: 100%;
+    height: auto;
+}
+
+.bar-img img {
+    width: 100%;
+    height: auto;
+    display: block;
+}
+
+/* 电影信息文本 */
+.bar-message {
+    flex: 1;
+    padding-top: 10px;
+}
+
+.bar-messae-text h3 {
+    font-size: 32px;
+    font-weight: 600;
+    margin-bottom: 15px;
+    color: #FFFFFF;
+}
+
+/* 电影类型标签横向排列 */
+.bar-messae-text p {
+    display: inline-block;
+    margin-right: 12px;
+    margin-bottom: 8px;
+    margin-top: 8px;
+    font-size: 16px;
+    line-height: 1.8;
+    color: rgba(255, 255, 255, 0.8);
+}
+
+.bar-messae-text p:first-of-type {
+    color: #9BB7D4;
+    font-weight: 500;
+}
+
+/* 购票信息区域  */
+.bar-bottom-left {
+    display: flex;
+    align-items: center;
+    gap: 50px;
+    margin-top: 10px;
+}
+
+/* 价格按钮 */
+.bar-bottom-left div.a-bottom {
+    display: inline-block;
+    background: rgba(255, 255, 255, 0.15);
+    padding: 8px 20px;
+    border-radius: 30px;
+    font-size: 16px;
+    color: #FFFFFF;
+    margin: 0;
+    cursor: default;
+}
+
+.bar-bottom-left div.a-bottom:hover,
+.bar-bottom-left div.a-bottom:focus,
+.bar-bottom-left div.a-bottom:active {
+    background: rgba(255, 255, 255, 0.15) !important;
+    color: #FFFFFF !important;
+    transform: none !important;
+    box-shadow: none !important;
+    cursor: default !important;
+    text-decoration: none !important;
+    transition: none !important;
+}
+
+/* 购票按钮*/
+.bar-bottom-left a.a-bottom {
+    display: inline-block;
+    background: linear-gradient(135deg, #e53e3e 0%, #c53030 100%);
+    padding: 8px 30px;
+    border-radius: 40px;
+    font-size: 18px;
+    font-weight: 600;
+    color: #FFFFFF;
+    box-shadow: 0 8px 16px rgba(229, 62, 62, 0.3);
+    transition: all 0.25s ease;
+    text-decoration: none;
+    margin: 1px 0px 20px 0px !important;
+}
+
+/* 购票按钮悬停效果 */
+.bar-bottom-left a.a-bottom:hover {
+    transform: translateY(-2px);
+    box-shadow: 0 12px 20px rgba(229, 62, 62, 0.4);
+}
+
+/*口碑票房卡片 */
+.bar-bottom-right {
+    display: flex;
+    gap: 30px;
+    margin-top: 10px;
+    background: rgba(255, 255, 255, 0.1);
+    padding: 15px 25px;
+    border-radius: 60px;
+    backdrop-filter: blur(10px);
+}
+
+.right-score,
+.right-office {
+    text-align: center;
+}
+
+.right-score span,
+.right-office span {
+    font-size: 14px;
+    color: rgba(255, 255, 255, 0.7);
+    display: block;
+    margin-bottom: 5px;
+}
+
+.right-score h2,
+.right-office h2 {
+    font-size: 24px;
+    font-weight: 700;
+    color: #FFD700;
+    margin: 0;
+}
+
+
+.white {
+    height: 0;
+    background: transparent;
+}
+
+/* 内容区域（剧情简介、演职人员、热门短评） */
+.message {
+    width: 90%;
+    max-width: 1200px;
+    margin: 0 auto !important;
+    background: transparent;
+    border: none;
+    box-shadow: none;
+}
+
+.banner {
+    width: 100%;
+}
+
+
+.module {
+    background-color: #FFFFFF;
+    border-radius: 12px;
+    padding: 30px;
+    margin-bottom: 30px;
+    box-shadow: 0 4px 12px rgba(0, 0, 0, 0.04);
+    border: 1px solid #EEEEEE;
+}
+
+.module-title {
+    margin-bottom: 20px;
+}
+
+.module-title h2 {
+    font-size: 22px;
+    font-weight: 600;
+    color: #424242;
+    padding-left: 16px;
+    position: relative;
+    margin: 0;
+}
+
+.module-title h2::before {
+    content: '';
+    position: absolute;
+    left: 0;
+    top: 50%;
+    transform: translateY(-50%);
+    width: 6px;
+    height: 24px;
+    background-color: #7FA2C3;
+    border-radius: 3px;
+}
+
+.module-conte {
+    line-height: 1.8;
+    color: #616161;
+    font-size: 16px;
+}
+
+.module-conte span {
+    display: inline-block;
+    margin-right: 10px;
+}
+
+/* 热门短评列表 */
+.common-list {
+    margin-top: 10px;
+}
+
+.common-list ul {
+    list-style: none;
+    padding: 0;
+    margin: 0;
+}
+
+.common-list li {
+    display: flex;
+    gap: 20px;
+    padding: 20px 0;
+    border-bottom: 1px solid #EEEEEE;
+}
+
+.common-list li:last-child {
+    border-bottom: none;
+}
+
+/* 用户头像 */
+.usr-img {
+    flex-shrink: 0;
+    width: 56px;
+    height: 56px;
+    border-radius: 50%;
+    overflow: hidden;
+    background-color: #E8F0F7;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+}
+
+.usr-img .img {
+    width: 100%;
+    height: 100%;
+}
+
+.usr-img .img img {
+    width: 100%;
+    height: 100%;
+    object-fit: cover;
+}
+
+/* 评论内容 */
+.main-message {
+    flex: 1;
+}
+
+.user-name {
+    margin-bottom: 8px;
+}
+
+.user-name .name {
+    font-weight: 600;
+    color: #424242;
+    font-size: 16px;
+}
+
+.main-content {
+    color: #616161;
+    line-height: 1.6;
+    margin-bottom: 8px;
+}
+
+.commenttime {
+    color: #9E9E9E;
+    font-size: 13px;
+}
+
+/* 写评论按钮 */
+.commen-entry {
+    position: static;
+    color: #FFFFFF !important;
+    font-size: 15px !important;
+    display: inline-block;
+    margin-top: 20px;
+    margin-right: 10px;
+    padding: 12px 32px;
+    background-color: #6C8EB2;
+    color: #FFFFFF;
+    border-radius: 40px;
+    font-size: 16px;
+    font-weight: 500;
+    border: none;
+    cursor: pointer;
+    transition: all 0.25s ease;
+    box-shadow: 0 4px 12px rgba(108, 142, 178, 0.2);
+    text-decoration: none;
+}
+
+.commen-entry:hover {
+    background-color: #4A6B8A;
+    transform: translateY(-2px);
+    box-shadow: 0 8px 18px rgba(108, 142, 178, 0.3);
+    color: #FFFFFF;
+    text-decoration: none;
+}
+
+/* 评论模态框 */
+.modal-content {
+    border-radius: 12px;
+    border: none;
+    box-shadow: 0 20px 40px rgba(0, 0, 0, 0.15);
+}
+
+.modal-header {
+    border-bottom: 1px solid #EEEEEE;
+    padding: 20px 30px;
+}
+
+.modal-title {
+    font-size: 20px;
+    font-weight: 600;
+    color: #424242;
+}
+
+.modal-body {
+    padding: 30px;
+}
+
+.modal-body textarea {
+    width: 100%;
+    border: 1px solid #E0E0E0;
+    border-radius: 8px;
+    padding: 15px;
+    font-size: 15px;
+    resize: vertical;
+    transition: all 0.25s ease;
+}
+
+.modal-body textarea:focus {
+    outline: none;
+    border-color: #7FA2C3;
+    box-shadow: 0 0 0 3px rgba(108, 142, 178, 0.1);
+}
+
+.modal-footer {
+    border-top: 1px solid #EEEEEE;
+    padding: 20px 30px;
+}
+
+.modal-footer .btn-primary {
+    background-color: #6C8EB2;
+    border: none;
+    padding: 10px 30px;
+    border-radius: 40px;
+    font-weight: 500;
+    color: #FFFFFF;
+}
+
+.modal-footer .btn-primary:hover {
+    background-color: #4A6B8A;
+}
+
+.modal-footer .btn-secondary {
+    background-color: #F5F5F5;
+    border: 1px solid #E0E0E0;
+    color: #616161;
+    padding: 10px 30px;
+    border-radius: 40px;
+}
+
+.modal-footer .btn-secondary:hover {
+    background-color: #EEEEEE;
+    color: #424242;
+}
+
+/* 响应式调整 */
+@media (max-width: 992px) {
+    .bar-container {
+        flex-direction: column;
+        align-items: center;
+        text-align: center;
+    }
+
+    .bar-img-a {
+        width: 200px;
+    }
+
+    .bar-bottom-right {
+        justify-content: center;
+    }
+
+    .bar-bottom-left {
+        text-align: center;
+    }
+}
+
+@media (max-width: 768px) {
+    .bar {
+        padding: 20px 0;
+    }
+
+    .module {
+        padding: 20px;
+    }
+
+    .common-list li {
+        flex-direction: column;
+        align-items: center;
+        text-align: center;
+    }
+
+    .usr-img {
+        margin-bottom: 10px;
+    }
+}

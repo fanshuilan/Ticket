@@ -1,0 +1,436 @@
+/* ========================================
+   admin.css - 后台管理专用样式（莫兰迪色系）
+   基于 layuiAdmin 框架，覆盖默认颜色
+   白色为主，灰色为辅，点缀淡蓝色
+   ======================================== */
+
+/* 引入公共变量（需确保 public.css 已加载） */
+@import url("/static/css/public.css");
+
+/* 全局重置 */
+.layui-layout-admin .layui-header {
+  background-color: var(--white, #FFFFFF);
+  border-bottom: 1px solid var(--gray-200, #EEEEEE);
+  box-shadow: 0 1px 4px rgba(0, 0, 0, 0.02);
+}
+
+.layui-layout-admin .layui-logo {
+  background-color: var(--blue-500, #6C8EB2);
+  color: var(--white, #FFFFFF);
+  font-weight: 500;
+  border-bottom: 1px solid var(--blue-600, #4A6B8A);
+}
+
+.layui-layout-admin .layui-side {
+  background-color: var(--gray-800, #424242);
+  box-shadow: 1px 0 4px rgba(0, 0, 0, 0.05);
+}
+
+/* 侧边菜单 */
+.layui-side-menu .layui-nav {
+  background-color: transparent;
+  color: var(--gray-300, #E0E0E0);
+}
+
+.layui-side-menu .layui-nav .layui-nav-item a {
+  color: var(--gray-300, #E0E0E0);
+  transition: all 0.2s;
+}
+
+.layui-side-menu .layui-nav .layui-nav-item a:hover {
+  background-color: var(--blue-100, #E8F0F7);
+  color: var(--blue-700, #3A5470);
+}
+
+.layui-side-menu .layui-nav .layui-nav-itemed > a {
+  background-color: rgba(0, 0, 0, 0.1);
+  color: var(--white, #FFFFFF);
+}
+
+.layui-side-menu .layui-nav .layui-this a {
+  background-color: var(--blue-500, #6C8EB2);
+  color: var(--white, #FFFFFF);
+}
+
+.layui-side-menu .layui-nav .layui-nav-child {
+  background-color: rgba(0, 0, 0, 0.1);
+}
+
+.layui-side-menu .layui-nav .layui-nav-child a {
+  padding-left: 45px;
+}
+
+.layui-side-menu .layui-nav .layui-nav-more {
+  border-top-color: var(--gray-400, #BDBDBD);
+}
+
+.layui-side-menu .layui-nav-itemed > a .layui-nav-more {
+  border-bottom-color: var(--gray-400, #BDBDBD);
+}
+
+/* 头部导航 */
+.layui-layout-admin .layui-header .layui-nav {
+  background-color: transparent;
+}
+
+.layui-layout-admin .layui-header .layui-nav .layui-nav-item a {
+  color: var(--gray-700, #616161);
+}
+
+.layui-layout-admin .layui-header .layui-nav .layui-nav-item a:hover {
+  color: var(--blue-500, #6C8EB2);
+}
+
+.layui-layout-admin .layui-header .layui-nav .layui-this a {
+  color: var(--blue-500, #6C8EB2);
+  background-color: transparent;
+}
+
+.layui-layout-admin .layui-header .layui-nav-bar {
+  background-color: var(--blue-500, #6C8EB2);
+}
+
+/* 面包屑 */
+.layadmin-pagetabs {
+  background-color: var(--white, #FFFFFF);
+  border-bottom: 1px solid var(--gray-200, #EEEEEE);
+}
+
+.layadmin-pagetabs .layui-tab-title li {
+  color: var(--gray-700, #616161);
+}
+
+.layadmin-pagetabs .layui-tab-title li.layui-this {
+  color: var(--blue-500, #6C8EB2);
+  background-color: var(--blue-100, #E8F0F7);
+}
+
+.layadmin-pagetabs .layui-tab-title li.layui-this:after {
+  background-color: var(--blue-500, #6C8EB2);
+}
+
+.layadmin-pagetabs .layui-tab-title li:hover {
+  background-color: var(--gray-100, #F5F5F5);
+}
+
+/* 主体区域 */
+.layui-layout-admin .layui-body {
+  background-color: var(--gray-50, #FAFAFA);
+  padding: 15px;
+}
+
+/* 卡片容器 */
+.layui-card {
+  background-color: var(--white, #FFFFFF);
+  border-radius: 8px;
+  box-shadow: 0 2px 8px rgba(0, 0, 0, 0.03);
+  border: 1px solid var(--gray-200, #EEEEEE);
+}
+
+.layui-card-header {
+  border-bottom: 1px solid var(--gray-200, #EEEEEE);
+  color: var(--gray-800, #424242);
+  font-weight: 500;
+  padding: 15px 20px;
+}
+
+.layui-card-header .layui-icon {
+  color: var(--blue-400, #7FA2C3);
+}
+
+.layui-card-body {
+  padding: 20px;
+}
+
+/* 表格 */
+.layui-table {
+  color: var(--gray-700, #616161);
+}
+
+.layui-table th {
+  background-color: var(--gray-100, #F5F5F5);
+  color: var(--gray-800, #424242);
+  font-weight: 500;
+  border-color: var(--gray-200, #EEEEEE);
+}
+
+.layui-table td {
+  border-color: var(--gray-200, #EEEEEE);
+}
+
+.layui-table tbody tr:hover {
+  background-color: var(--blue-100, #E8F0F7);
+}
+
+.layui-table[lay-even] tr:nth-child(even) {
+  background-color: var(--gray-50, #FAFAFA);
+}
+
+/* 按钮 */
+.layui-btn {
+  border-radius: 4px;
+  transition: all 0.2s;
+}
+
+.layui-btn-primary {
+  background-color: var(--white, #FFFFFF);
+  border: 1px solid var(--gray-300, #E0E0E0);
+  color: var(--gray-700, #616161);
+}
+
+.layui-btn-primary:hover {
+  border-color: var(--blue-400, #7FA2C3);
+  color: var(--blue-500, #6C8EB2);
+}
+
+.layui-btn-normal {
+  background-color: var(--blue-500, #6C8EB2);
+  border-color: var(--blue-500, #6C8EB2);
+}
+
+.layui-btn-normal:hover {
+  background-color: var(--blue-600, #4A6B8A);
+  border-color: var(--blue-600, #4A6B8A);
+}
+
+.layui-btn-warm {
+  background-color: var(--gray-600, #757575);
+  border-color: var(--gray-600, #757575);
+}
+
+.layui-btn-warm:hover {
+  background-color: var(--gray-700, #616161);
+  border-color: var(--gray-700, #616161);
+}
+
+.layui-btn-danger {
+  background-color: #D88A8A; /* 莫兰迪红 */
+  border-color: #D88A8A;
+}
+
+.layui-btn-danger:hover {
+  background-color: #c07373;
+  border-color: #c07373;
+}
+
+.layui-btn-sm {
+  border-radius: 20px;
+}
+
+/* 分页 */
+.layui-laypage a,
+.layui-laypage span {
+  background-color: var(--white, #FFFFFF);
+  border: 1px solid var(--gray-300, #E0E0E0);
+  color: var(--gray-700, #616161);
+  border-radius: 4px;
+  margin: 0 2px;
+  transition: all 0.2s;
+}
+
+.layui-laypage a:hover {
+  background-color: var(--blue-100, #E8F0F7);
+  border-color: var(--blue-300, #9BB7D4);
+  color: var(--blue-700, #3A5470);
+}
+
+.layui-laypage .layui-laypage-curr .layui-laypage-em {
+  background-color: var(--blue-500, #6C8EB2);
+  border-radius: 4px;
+}
+
+.layui-laypage .layui-laypage-curr span {
+  color: var(--white, #FFFFFF);
+  border-color: var(--blue-500, #6C8EB2);
+}
+
+/* 表单元素 */
+.layui-input,
+.layui-select,
+.layui-textarea {
+  border: 1px solid var(--gray-300, #E0E0E0);
+  border-radius: 4px;
+  transition: all 0.2s;
+  color: var(--gray-700, #616161);
+}
+
+.layui-input:focus,
+.layui-select:focus,
+.layui-textarea:focus {
+  border-color: var(--blue-400, #7FA2C3);
+  box-shadow: 0 0 0 3px rgba(124, 162, 195, 0.1);
+}
+
+.layui-form-checkbox[lay-skin=primary] i {
+  border-color: var(--gray-400, #BDBDBD);
+}
+
+.layui-form-checked[lay-skin=primary] i {
+  border-color: var(--blue-500, #6C8EB2);
+  background-color: var(--blue-500, #6C8EB2);
+  color: var(--white, #FFFFFF);
+}
+
+.layui-form-radio > i {
+  color: var(--gray-400, #BDBDBD);
+}
+
+.layui-form-radioed > i,
+.layui-form-radio > i:hover {
+  color: var(--blue-500, #6C8EB2);
+}
+
+/* 标签 */
+.layui-tab-title {
+  border-bottom-color: var(--gray-200, #EEEEEE);
+}
+
+.layui-tab-title li {
+  color: var(--gray-700, #616161);
+}
+
+.layui-tab-title li.layui-this {
+  color: var(--blue-500, #6C8EB2);
+}
+
+.layui-tab-title li.layui-this:after {
+  background-color: var(--blue-500, #6C8EB2);
+}
+
+.layui-tab-brief > .layui-tab-title .layui-this {
+  color: var(--blue-500, #6C8EB2);
+}
+
+/* 进度条 */
+.layui-progress-bar {
+  background-color: var(--blue-400, #7FA2C3);
+}
+
+/* 弹窗 */
+.layui-layer-title {
+  background-color: var(--white, #FFFFFF);
+  border-bottom: 1px solid var(--gray-200, #EEEEEE);
+  color: var(--gray-800, #424242);
+}
+
+.layui-layer-btn a {
+  border: 1px solid var(--gray-300, #E0E0E0);
+  background-color: var(--white, #FFFFFF);
+  color: var(--gray-700, #616161);
+}
+
+.layui-layer-btn .layui-layer-btn0 {
+  border-color: var(--blue-500, #6C8EB2);
+  background-color: var(--blue-500, #6C8EB2);
+  color: var(--white, #FFFFFF);
+}
+
+/* 右侧操作面板（如消息盒子） */
+.layui-layer-adminRight {
+  background-color: var(--white, #FFFFFF);
+  border-left: 1px solid var(--gray-200, #EEEEEE);
+}
+
+/* 统计卡片（例如主页仪表盘） */
+.layadmin-backlog-body {
+  background-color: var(--gray-100, #F5F5F5);
+  border-radius: 4px;
+  padding: 10px;
+}
+
+.layadmin-backlog-body h3 {
+  color: var(--gray-600, #757575);
+}
+
+.layadmin-backlog-body p cite {
+  color: var(--blue-500, #6C8EB2);
+}
+
+/* 快捷方式 */
+.layadmin-shortcut li .layui-icon {
+  background-color: var(--gray-100, #F5F5F5);
+  color: var(--gray-700, #616161);
+}
+
+.layadmin-shortcut li:hover .layui-icon {
+  background-color: var(--blue-100, #E8F0F7);
+  color: var(--blue-600, #4A6B8A);
+}
+
+/* 文字颜色辅助 */
+.layui-text a {
+  color: var(--blue-500, #6C8EB2);
+}
+
+.layui-text a:hover {
+  color: var(--blue-700, #3A5470);
+}
+
+/* 表格操作列图标（用于编辑、删除等） */
+.layui-table-view .layui-table td .layui-btn + .layui-btn {
+  margin-left: 5px;
+}
+
+/* 自定义背景色 */
+.layui-bg-blue {
+  background-color: var(--blue-500, #6C8EB2) !important;
+}
+
+.layui-bg-gray {
+  background-color: var(--gray-100, #F5F5F5) !important;
+}
+
+/* 响应式调整 */
+@media (max-width: 768px) {
+  .layui-layout-admin .layui-side {
+    background-color: var(--gray-800, #424242);
+  }
+}
+/* ===== 侧边菜单终极强制覆盖 - 莫兰迪色系 ===== */
+html body .layui-layout-admin .layui-side.layui-side-menu {
+  background-color: #424242 !important;
+}
+
+html body .layui-layout-admin .layui-side .layui-nav.layui-nav-tree {
+  background-color: transparent !important;
+}
+
+html body .layui-layout-admin .layui-side .layui-nav .layui-nav-item > a {
+  color: #E0E0E0 !important;
+  background-color: transparent !important;
+}
+
+html body .layui-layout-admin .layui-side .layui-nav .layui-nav-item > a:hover {
+  background-color: #E8F0F7 !important;
+  color: #3A5470 !important;
+}
+
+html body .layui-layout-admin .layui-side .layui-nav .layui-nav-item.layui-this > a {
+  background-color: #6C8EB2 !important;
+  color: #FFFFFF !important;
+}
+
+html body .layui-layout-admin .layui-side .layui-nav .layui-nav-child a {
+  color: #CCCCCC !important;
+}
+
+html body .layui-layout-admin .layui-side .layui-nav .layui-nav-child a:hover {
+  background-color: #E8F0F7 !important;
+  color: #3A5470 !important;
+}
+
+html body .layui-layout-admin .layui-side .layui-nav .layui-nav-item a .layui-icon {
+  color: #BDBDBD !important;
+}
+
+html body .layui-layout-admin .layui-side .layui-nav .layui-nav-item.layui-this a .layui-icon {
+  color: #FFFFFF !important;
+}
+
+html body .layui-layout-admin .layui-side .layui-nav .layui-nav-more {
+  border-top-color: #BDBDBD !important;
+}
+
+html body .layui-layout-admin .layui-side .layui-nav .layui-nav-itemed > a .layui-nav-more {
+  border-bottom-color: #BDBDBD !important;
+}

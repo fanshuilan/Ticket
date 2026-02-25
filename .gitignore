@@ -1,0 +1,73 @@
+### Java ###
+*.class
+*.jar
+*.war
+*.ear
+*.log
+*.lock
+hs_err_pid*
+replay_pid*
+
+### Maven ###
+target/
+pom.xml.tag
+pom.xml.releaseBackup
+pom.xml.versionsBackup
+pom.xml.next
+release.properties
+dependency-reduced-pom.xml
+buildNumber.properties
+.mvn/timing.properties
+.mvn/wrapper/maven-wrapper.jar
+
+### IntelliJ IDEA ###
+.idea/
+*.iml
+*.iws
+*.ipr
+out/
+.classpath
+.project
+.settings/
+bin/
+
+### Eclipse ###
+.settings/
+.classpath
+.project
+bin/
+
+### NetBeans ###
+nbproject/private/
+build/
+nbbuild/
+dist/
+nbdist/
+nbactions.xml
+nb-configuration.xml
+
+### VS Code ###
+.vscode/
+
+### OS ###
+.DS_Store
+Thumbs.db
+desktop.ini
+
+### Logs ###
+logs/
+*.log
+
+### Temp ###
+temp/
+tmp/
+*.tmp
+*.temp
+
+### Uploads ###
+uploads/
+upload/
+
+### Project specific ###
+movie.sql
+README.md
